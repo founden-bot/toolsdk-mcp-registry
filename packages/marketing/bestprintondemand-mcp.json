@@ -1,0 +1,17 @@
+{
+  "type": "mcp-server",
+  "name": "BestPrintOnDemand",
+  "packageName": "@toolsdk-remote/bestprintondemand-mcp",
+  "description": "Free, read-only US print-on-demand supplier cost comparisons across Printful, Printify, Gelato, CustomCat, and Tapstitch: base costs, US shipping, Etsy, Shopify and TikTok Shop net margins, price changes, 2026 holiday order deadlines, and delivery times (6 tools, no API key required).",
+  "url": "https://github.com/founden-bot/bestprintondemand-mcp",
+  "readme": "https://bestprintondemand.co/data",
+  "runtime": "node",
+  "author": "BestPrintOnDemand",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bestprintondemand.co/mcp"
+    }
+  ]
+}
