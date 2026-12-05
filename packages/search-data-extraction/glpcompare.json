@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "GLPcompare",
+  "packageName": "@toolsdk-remote/glpcompare",
+  "description": "Public, read-only US GLP-1 medication cash price, telehealth clinic, FDA shortage status, and clinical trial evidence server (semaglutide, tirzepatide, Ozempic, Wegovy, Zepbound, Mounjaro, compounded clinics). Every price cites its source URL and verification date. No authentication or patient data.",
+  "url": "https://glpcompare.co/developers",
+  "readme": "https://glpcompare.co/developers",
+  "runtime": "node",
+  "author": "GLPcompare",
+  "logo": "https://glpcompare.co/brand/icon.svg",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://glpcompare.co/api/mcp"
+    }
+  ]
+}
