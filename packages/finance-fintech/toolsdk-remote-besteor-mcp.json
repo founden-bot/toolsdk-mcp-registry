@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "BestEOR.co EOR Pricing & Global Employment Costs MCP",
+  "packageName": "@toolsdk-remote/besteor-mcp",
+  "description": "Free, public, read-only remote MCP server providing primary-source-cited Employer of Record (EOR) monthly fees across 93+ providers, statutory employer payroll tax breakdowns across 139 countries, and 16-country Entity vs. EOR break-even models (CC BY 4.0, no API key required).",
+  "readme": "https://besteor.co/mcp-server",
+  "url": "https://github.com/founden-bot/besteor-global-employment-data",
+  "runtime": "node",
+  "license": "CC-BY-4.0",
+  "author": "BestEOR.co",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://besteor.co/api/mcp"
+    }
+  ]
+}
